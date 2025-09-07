@@ -1,4 +1,4 @@
-package semana_1_revisao_e_consolidação_da_logica;
+package revisao_e_logica;
 
 import java.util.Scanner;
 
